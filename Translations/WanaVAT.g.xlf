@@ -13,15 +13,65 @@
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Report wan Remaining VAT - Property Caption</note>
         </trans-unit>
-        <trans-unit id="Report 3676187681 - Method 36190024 - NamedType 1417930510" size-unit="char" translate="yes" xml:space="preserve">
-          <source>Do-you want to create an Excel book for %1 %2(s)?</source>
+        <trans-unit id="Report 3676187681 - ReportColumn 3720272838 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Entry Bill-to/Pay-to No.</source>
           <note from="Developer" annotates="general" priority="2"></note>
-          <note from="Xliff Generator" annotates="general" priority="3">Report wan Remaining VAT - Method Export - NamedType ltConfirm</note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report wan Remaining VAT - ReportColumn BilltoPaytoNo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3676187681 - ReportColumn 3117834186 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document No.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report wan Remaining VAT - ReportColumn DocumentNo - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3676187681 - ReportColumn 4237283545 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Document Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report wan Remaining VAT - ReportColumn DocumentType - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3676187681 - ReportColumn 3037438984 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Posting Date</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report wan Remaining VAT - ReportColumn PostingDate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3676187681 - ReportColumn 2963367157 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Remaining Unrealized Amount</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report wan Remaining VAT - ReportColumn RemainingUnrealizedAmount - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3676187681 - ReportColumn 137712686 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Remaining Unrealized Base</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report wan Remaining VAT - ReportColumn RemainingUnrealizedBase - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3676187681 - ReportColumn 1878130204 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>Type</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report wan Remaining VAT - ReportColumn Type - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3676187681 - ReportColumn 4080497836 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Bus. Posting Group</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report wan Remaining VAT - ReportColumn VATBusPostingGroup - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3676187681 - ReportColumn 3154983911 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>VAT Prod. Posting Group</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report wan Remaining VAT - ReportColumn VATProdPostingGroup - Property Caption</note>
         </trans-unit>
         <trans-unit id="Report 3676187681 - Control 3037438984 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>Posting Date</source>
           <note from="Developer" annotates="general" priority="2"></note>
           <note from="Xliff Generator" annotates="general" priority="3">Report wan Remaining VAT - Control PostingDate - Property Caption</note>
+        </trans-unit>
+        <trans-unit id="Report 3676187681 - ReportLayout 1584093854 - Property 2166945456" size-unit="char" translate="yes" xml:space="preserve">
+          <source>The WanaVAT Remaining VAT (Excel) provides VAT entries remaining amount analysis.</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report wan Remaining VAT - ReportLayout WanaVAT - Property Summary</note>
+        </trans-unit>
+        <trans-unit id="Report 3676187681 - ReportLayout 1584093854 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
+          <source>WanaVAT Remaining VAT (Excel)</source>
+          <note from="Developer" annotates="general" priority="2"></note>
+          <note from="Xliff Generator" annotates="general" priority="3">Report wan Remaining VAT - ReportLayout WanaVAT - Property Caption</note>
         </trans-unit>
         <trans-unit id="Query 3815257536 - Property 2879900210" size-unit="char" translate="yes" xml:space="preserve">
           <source>VAT Statement Distinct Posting</source>

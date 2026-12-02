@@ -2,7 +2,7 @@
   "id": "777362d9-e34a-404f-9c21-f84ee69f3f95",
   "name": "WanaVAT",
   "publisher": "Wanamics",
-  "version": "27.0.0.3",
+  "version": "29.0.0.1",
   "brief": "",
   "description": "",
   "privacyStatement": "",
@@ -26,7 +26,7 @@
     "allowDownloadingSource": true,
     "includeSourceInSymbolFile": true
   },
-  "runtime": "15.0",
+  "runtime": "18.0",
   "features": [
     "NoImplicitWith",
     "TranslationFile", 

@@ -58,11 +58,11 @@ Un contrôle a donc été ajouté pour exiger un compte client ou fournisseur en
 ### Cadrage de la TVA en attente
 La TVA en attente devrait correspondre aux écritures non lettrées.
 
-Le traitement **TVA en attente**, extrait (au format .xlsx) le détail des écritures TVA permettant de justifier la TVA en attente à une date donnée.
+L'état **TVA en attente**, extrait (au format .xlsx) le détail des écritures TVA permettant de justifier la TVA en attente à une date donnée.
 
 ![TVA en attente](images/tva-en-attente.png)
 
-Un tableau croisé dynamique par **Groupe compta. marché TVA** et **Groupe compta. produit TVA** doit permettre de vérifier le cadrage avec la comptabilité générale (selon les **Paramètres comptabilisation TVA**, ces écritures peuvent concerner plusieurs comptes généraux et/ou plusieurs taux).
+Le tableau croisé dynamique associé (par **Groupe compta. marché TVA** et **Groupe compta. produit TVA**) doit permettre de vérifier le cadrage avec la comptabilité générale (selon les **Paramètres comptabilisation TVA**, ces écritures peuvent concerner plusieurs comptes généraux et/ou plusieurs taux).
 
 En cas d’écart, il faudra vérifier qu’aucune écriture n’a été passée directement sur les comptes de TVA en attente (ce qui n’arrivera pas si **Imputation directe** n’est pas autorisée sur les comptes de TVA).
 
